@@ -139,14 +139,10 @@ if (ppm > 50) {
 
 ## Credits
 
-This project bundles third-party libraries. Each one belongs to its original authors and keeps its own license. The MIT License for this project does **not** apply to them.
+This project bundles third-party libraries. Each one belongs to its original authors and keeps its own license. 
 
 - **LiquidCrystal_I2C 1.1.2**: by Frank de Brabander, maintained by Marco Schwartz, based on work by DFRobot. Source: <https://github.com/marcoschwartz/LiquidCrystal_I2C>. The bundled copy has no license file. It is included here unchanged, for convenience. You can also install it from the Arduino IDE Library Manager.
 - **MQ2_LPG 1.0.1**: by Devan C. M. Wijaya. Source: <https://github.com/cakraawijaya/MQ2_LPG>. Licensed under the MIT License (see `lib/MQ2_LPG-1.0.1/LICENSE`).
-
-## License
-
-This project's own code and files (the sketch, circuit diagram and docs) are released under the [MIT License](LICENSE). The bundled libraries in `lib/` keep their original licenses, as listed in [Credits](#credits).
 
 ## Safety Notice
 
